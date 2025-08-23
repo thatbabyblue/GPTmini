@@ -73,7 +73,7 @@ During generation you can adjust:
 
 🙌 **Acknowledgements**
 
-- Inspired by Andrej Karpathy’s nanoGPT
+- Inspired by [**Andrej Karpathy’s nanoGPT**](https://github.com/karpathy/nanoGPT)
 - Built with PyTorch
 
 
