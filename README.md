@@ -23,10 +23,14 @@ It is built from scratch with **PyTorch**, following the GPT training and text g
 
 ## 📂 Project Structure
 ```
-├── model.py # GPT model, config, encode/decode helpers
-├── train.py # (if you used one for initial training)
-├── finetune.py # script for fine-tuning on modern text
-├── input.txt # training dataset (original Shakespeare text)
-├── modern_text.txt # new dataset for fine-tuning
-└── README.md # project documentation
+.
+├── assets 
+│   └── logo.png
+├── fine_tune.py
+├── generate.py
+├── input.txt
+├── model.py
+├── modern_text.txt
+├── README.md
+└── train.py
 ```
